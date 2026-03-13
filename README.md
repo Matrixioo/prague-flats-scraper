@@ -5,7 +5,7 @@ A simple Python script to scrape apartment rental listings in Prague directly fr
 ## What it does
 * Bypasses the website's frontend and fetches real estate data directly via their JSON API.
 * Uses **Pandas** and **Regex** to clean raw text (e.g., extracting exact square meters from strings like "Pronájem bytu 2+kk 54 m²").
-* Calculates the exact `price_per_sqm` for each flat to find true value.
+* Calculates the exact `price per sqm` for each flat to find true value.
 * Generates direct, clickable URLs for each property.
 * Sorts and saves the best results into a clean CSV file.
 

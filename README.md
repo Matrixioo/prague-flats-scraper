@@ -1,6 +1,6 @@
 # Sreality Flats Scraper
 
-A simple Python script to scrape apartment rental listings in Prague directly from the **Sreality.cz** hidden API, helping to find the best deals based on the price per square meter.
+A simple Python script to scrape apartment rental listings in Prague directly from the **Sreality.cz** API, helping to find the best deals based on the price per square meter.
 
 ## What it does
 * Bypasses the website's frontend and fetches real estate data directly via their JSON API.
